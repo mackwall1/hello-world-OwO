@@ -7,3 +7,5 @@ i *was* originally going to keep my .css and .conf files from Hyprland, Waybar, 
 but *maybe*, this repo will help me see my progress and give me **more motivation** to keep going!
 
 don't ask why i added random font stuff.
+
+sorry for making so many commits in a short amount of time but, blame my friend... uhh... forget it, i can't find his github page right now (i don't even know if it's called a github page or an account TwT), i will prolly like, mention him soon enough tho!
